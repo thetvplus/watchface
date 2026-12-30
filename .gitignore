@@ -1,0 +1,13 @@
+bin/
+*.der
+*.pem
+*.p12
+
+# Local simulator suites and verification tools
+tests/
+tests.jungle
+test_*.py
+*_test.py
+/tv-*/tools/check_*.py
+.pytest_cache/
+__pycache__/

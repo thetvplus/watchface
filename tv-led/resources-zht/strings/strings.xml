@@ -1,0 +1,27 @@
+<strings>
+    <string id="AppName">LED</string>
+    <string id="Color">時間顏色</string>
+    <string id="ColorHex">時間顏色（HEX）</string>
+    <string id="Red">LED 紅</string>
+    <string id="Amber">琥珀色</string>
+    <string id="Green">磷光綠</string>
+    <string id="White">柔白色</string>
+    <string id="Custom">自訂 HEX</string>
+    <string id="CustomSeconds">自訂（1–60 秒）</string>
+    <string id="InvalidSeconds">請輸入 1 到 60 的整數秒</string>
+    <string id="InvalidHex">請輸入六位色碼，如 FF3924</string>
+    <string id="ClockSync">亮屏校時頻率</string>
+    <string id="AtMinute">分鐘變更時</string>
+    <string id="ThreeSeconds">每 3 秒</string>
+    <string id="EverySecond">每秒</string>
+    <string id="Size">數字大小</string>
+    <string id="Height">數字高度比例</string>
+    <string id="Large">大（100%）</string>
+    <string id="MediumSize">中（80%）</string>
+    <string id="Small">小（60%）</string>
+    <string id="Normal">預設（100%）</string>
+    <string id="Tall">拉伸（125%）</string>
+    <string id="ShortHeight">壓縮（75%）</string>
+    <string id="CustomHeight">自訂（50–150%）</string>
+    <string id="InvalidHeight">請輸入 50 到 150 的整數百分比</string>
+</strings>

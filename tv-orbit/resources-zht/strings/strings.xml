@@ -1,0 +1,24 @@
+<strings>
+    <string id="AppName">Orbit</string>
+    <string id="Format">時間格式</string>
+    <string id="SystemFormat">跟隨手錶</string>
+    <string id="Twelve">12 小時</string>
+    <string id="TwentyFour">24 小時</string>
+    <string id="Color">時間顏色</string>
+    <string id="ColorHex">時間顏色（HEX）</string>
+    <string id="White">白色</string>
+    <string id="Amber">琥珀色</string>
+    <string id="Blue">天藍色</string>
+    <string id="Green">柔綠色</string>
+    <string id="Custom">自訂 HEX</string>
+    <string id="InvalidHex">請輸入六位色碼，如 FFAA00</string>
+    <string id="Scale">軌道比例</string>
+    <string id="InnerScale">內圈放大</string>
+    <string id="NearScale">近似實距</string>
+    <string id="BalancedScale">均衡分布</string>
+    <string id="ConcentricScale">同心圓</string>
+    <string id="OrbitRefresh">軌道更新</string>
+    <string id="Daily">每天</string>
+    <string id="EveryTwoDays">每 2 天</string>
+    <string id="EveryThreeDays">每 3 天</string>
+</strings>

@@ -1,0 +1,27 @@
+<strings>
+    <string id="AppName">LED</string>
+    <string id="Color">Time color</string>
+    <string id="ColorHex">Time color (HEX)</string>
+    <string id="Red">LED red</string>
+    <string id="Amber">Amber</string>
+    <string id="Green">Phosphor green</string>
+    <string id="White">Soft white</string>
+    <string id="Custom">Custom HEX</string>
+    <string id="CustomSeconds">Custom (1–60 s)</string>
+    <string id="InvalidSeconds">Enter 1 to 60 whole seconds</string>
+    <string id="InvalidHex">Enter six hex digits, e.g. FF3924</string>
+    <string id="ClockSync">Clock sampling</string>
+    <string id="AtMinute">On minute change</string>
+    <string id="ThreeSeconds">Every 3 seconds</string>
+    <string id="EverySecond">Every second</string>
+    <string id="Size">Digit size</string>
+    <string id="Height">Digit height</string>
+    <string id="Large">Large (100%)</string>
+    <string id="MediumSize">Medium (80%)</string>
+    <string id="Small">Small (60%)</string>
+    <string id="Normal">Default (100%)</string>
+    <string id="Tall">Stretched (125%)</string>
+    <string id="ShortHeight">Compressed (75%)</string>
+    <string id="CustomHeight">Custom (50–150%)</string>
+    <string id="InvalidHeight">Enter 50 to 150 percent</string>
+</strings>
